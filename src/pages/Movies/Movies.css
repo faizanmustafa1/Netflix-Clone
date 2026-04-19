@@ -1,0 +1,17 @@
+.movies {
+  min-height: 100vh;
+}
+
+.movies-hero {
+  padding: 100px 6% 40px;
+}
+
+.movies-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.movies-hero p {
+  color: #b3b3b3;
+  font-size: 17px;
+}
